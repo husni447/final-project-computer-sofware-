@@ -1,0 +1,2 @@
+Model,Total Customers,Training Customers,Validation Customers,Testing Customers,Input Features,Dropout,Learning Rate,Class Weight,Threshold,Batch Size,Epochs,Trainable Parameters,Accuracy,Precision,Recall,F1-score,ROC-AUC,Average Precision
+Optimized IA-DNN,10000,7000,1500,1500,13,0.4,0.001,3.908835904628331,0.66,64,50,12161,0.8646666666666667,0.6808510638297872,0.6295081967213115,0.6541737649063032,0.862561218190548,0.7198594449789951

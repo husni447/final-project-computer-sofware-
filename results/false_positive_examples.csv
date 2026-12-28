@@ -1,0 +1,6 @@
+credit_score,country,gender,age,tenure,balance,products_number,credit_card,active_member,estimated_salary,Actual,Predicted,Churn_Score,Correct,Error_Type
+789,Germany,Male,51,3,104677.09,1,1,0,74265.38,0,1,0.9657081,False,False Positive
+757,Germany,Male,31,1,127320.36,3,1,0,163170.32,0,1,0.9452893,False,False Positive
+688,Germany,Female,46,0,74458.25,1,0,1,6866.31,0,1,0.93271154,False,False Positive
+807,Germany,Female,31,1,141069.18,3,1,1,194257.11,0,1,0.9292955,False,False Positive
+714,Germany,Female,49,5,140510.89,1,1,0,141914.94,0,1,0.91225797,False,False Positive

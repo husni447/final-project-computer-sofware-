@@ -1,0 +1,6 @@
+credit_score,country,gender,age,tenure,balance,products_number,credit_card,active_member,estimated_salary,Actual,Predicted,Churn_Score,Correct,Error_Type
+779,France,Male,71,3,0.0,2,1,1,146895.36,1,0,0.014472765,False,False Negative
+674,France,Male,18,7,0.0,2,1,1,55753.12,1,0,0.031303413,False,False Negative
+786,France,Female,33,0,83036.05,1,0,1,154990.58,1,0,0.068373874,False,False Negative
+715,France,Male,41,4,94267.9,1,0,1,152821.12,1,0,0.082580276,False,False Negative
+477,France,Male,22,5,82559.42,2,0,0,163112.9,1,0,0.085108906,False,False Negative

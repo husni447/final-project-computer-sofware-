@@ -1,0 +1,14 @@
+Feature,Importance
+discrete__products_number,0.2744381070637527
+numerical__age,0.17997641071429585
+numerical__balance,0.13013540697375456
+categorical__country_Spain,0.11243830931753454
+categorical__country_France,0.07380306923860684
+discrete__active_member,0.05296939523408575
+categorical__country_Germany,0.050213736941548896
+categorical__gender_Male,0.04119485301418498
+numerical__estimated_salary,0.031691805386088935
+numerical__tenure,0.023583514373819732
+categorical__gender_Female,0.018206233333989512
+discrete__credit_card,0.010881425260567483
+numerical__credit_score,0.00046773314777032296

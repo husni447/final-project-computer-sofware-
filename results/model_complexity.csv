@@ -1,0 +1,6 @@
+Model,Trainable Parameters
+Tuned ANN,961
+Tuned DNN,3521
+Tuned TabNet,22098
+Dropout DNN,12161
+Optimized IA-DNN,12161
